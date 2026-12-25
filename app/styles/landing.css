@@ -114,7 +114,7 @@ button, input, textarea, select { font-family: inherit; }
 }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; white-space: nowrap; }
-.brand-logo { height: 32px; width: 32px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.brand-logo { height: 34px; width: auto; object-fit: contain; flex-shrink: 0; }
 .brand-wordmark { font-family: var(--font-display); font-size: 1.05rem; letter-spacing: -0.02em; color: var(--black); white-space: nowrap; }
 .brand-wordmark strong { font-weight: 800; }
 .brand-divider { width: 1px; height: 18px; background: var(--border-strong); margin: 0 4px; flex-shrink: 0; }
@@ -744,7 +744,7 @@ button, input, textarea, select { font-family: inherit; }
 @media (max-width: 640px) {
   .container { padding: 0 14px; }
   .nav-inner { gap: 8px; }
-  .brand-logo { height: 28px; width: 28px; }
+  .brand-logo { height: 30px; width: auto; }
   .brand-wordmark { font-size: 0.94rem; }
   .brand-tag, .brand-divider { display: none; }
   .nav-actions { gap: 6px; }

@@ -43,14 +43,13 @@ export function SiteHeader({ onOpenApply }: SiteHeaderProps) {
       <div className="container nav-inner">
         <Link href="/#top" className="brand" aria-label={`${SITE.brand} ${SITE.programName} Home`}>
           <Image
-            src="/assets/ecell-logo-dark.png"
+            src="/assets/ecell-logo-header.png"
             alt={SITE.brand}
-            width={34}
-            height={34}
+            width={158}
+            height={67}
             className="brand-logo"
             priority
           />
-          <span className="brand-wordmark">cell<strong>DTU</strong></span>
           <span className="brand-divider" aria-hidden="true" />
           <span className="brand-tag">VENTURE FELLOWS</span>
         </Link>
